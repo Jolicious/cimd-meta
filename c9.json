@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/Jolicious/cimd-meta@main/c9.json", "client_name": "cimd-recon-c9.json", "redirect_uris": ["https://example.com/cb"], "scope": "full read mcp offline_access"}
