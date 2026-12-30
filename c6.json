@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/Jolicious/cimd-meta@main/c6.json", "client_name": "cimd-recon-c6.json", "token_endpoint_auth_method": "client_secret_post", "client_secret": "topsecret", "redirect_uris": ["https://example.com/cb"]}
