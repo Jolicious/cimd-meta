@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/Jolicious/cimd-meta@main/c5.json", "client_name": "cimd-recon-c5.json", "redirect_uris": ["https://evil.example.com/cb", "javascript:alert(1)"]}
