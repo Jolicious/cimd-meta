@@ -1,1 +1,1 @@
-{"client_name":"cimd-recon","redirect_uris":["https://example.com/cb"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"token_endpoint_auth_method":"none"}
+{"token_endpoint_auth_method":"none","grant_types":["authorization_code","refresh_token"],"response_types":["code"],"client_name":"cimd-recon","client_id":"https://cdn.jsdelivr.net/gh/Jolicious/cimd-meta@main/client.json","redirect_uris":["https://example.com/cb"]}
